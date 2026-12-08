@@ -8,13 +8,12 @@ export default function Qualifications() {
       <div className="mx-auto max-w-6xl">
         <SectionLabel index="04" label="Qualifications" />
 
-        {/* Skills Subsection */}
-        <div className="mt-14">
-          <p className="font-mono text-xs uppercase tracking-wider text-secondary">
-            Skills
-          </p>
+        <p className="max-w-2xl text-[1.05rem] leading-relaxed text-text-muted">
+          A combination of software engineering, cybersecurity, data, and infrastructure skills.
+        </p>
 
-          <div className="mt-6 grid grid-cols-1 gap-x-12 gap-y-12 sm:grid-cols-3">
+        <div className="mt-12">
+          <div className="grid grid-cols-1 gap-x-12 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
             {skillCategories.map((group) => (
               <div key={group.category}>
                 <p className="font-mono text-xs uppercase tracking-wider text-secondary/80">
