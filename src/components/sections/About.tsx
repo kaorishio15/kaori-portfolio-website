@@ -6,7 +6,7 @@ export default function About() {
       <div className="mx-auto max-w-6xl">
         <div className="grid grid-cols-1 gap-14 md:grid-cols-[320px_1fr]">
           <div>
-            <SectionLabel index="05" label="About" />
+            <SectionLabel index="06" label="About" />
             <div className="aspect-[4/5] w-full max-w-xs overflow-hidden border border-border bg-bg-raised">
               <img
                 src="/images/headshots/kaori-sec-headshot-2.jpg"

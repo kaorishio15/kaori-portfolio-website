@@ -6,7 +6,7 @@ export default function Hackathons() {
   return (
     <section id="hackathons" className="border-t border-border px-6 py-20 md:px-10">
       <div className="mx-auto max-w-6xl">
-        <SectionLabel index="02" label="Hackathons" />
+        <SectionLabel index="03" label="Hackathons" />
     
         <div className="mt-14 flex flex-col gap-10">
           {hackathons.map((hackathon) => (

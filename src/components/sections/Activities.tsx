@@ -5,7 +5,7 @@ export default function Activities() {
   return (
     <section id="activities" className="border-t border-border px-6 py-20 md:px-10">
       <div className="mx-auto max-w-6xl">
-        <SectionLabel index="03" label="Activities" />
+        <SectionLabel index="04" label="Activities" />
 
         <div className="mt-14 flex flex-col gap-16">
           {activities.map((activity) => (
