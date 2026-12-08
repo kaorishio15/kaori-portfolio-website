@@ -7,10 +7,8 @@ export interface NavLink {
 
 export const navLinks: NavLink[] = [
   { label: 'Blog', href: 'https://technical-blog-nu.vercel.app/', external: true },
+  { label: 'About Me', href: '#about' },
   { label: 'Experience', href: '#experience' },
   { label: 'Projects', href: '#projects' },
-  { label: 'Hackathons', href: '#hackathons' },
-  { label: 'Activities', href: '#activities' },
   { label: 'Qualifications', href: '#qualifications' },
-  { label: 'About', href: '#about' },
 ]

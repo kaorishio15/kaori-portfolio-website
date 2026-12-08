@@ -6,11 +6,7 @@ export default function Qualifications() {
   return (
     <section id="qualifications" className="border-t border-border px-6 py-18 md:px-10">
       <div className="mx-auto max-w-6xl">
-        <SectionLabel index="05" label="Qualifications" />
-
-        <p className="max-w-2xl text-[1.05rem] leading-relaxed text-text-muted">
-          A combination of software engineering, cybersecurity, data, and infrastructure skills.
-        </p>
+        <SectionLabel index="04" label="Qualifications" />
 
         <div className="mt-12">
           <div className="grid grid-cols-1 gap-x-12 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">

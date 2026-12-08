@@ -13,12 +13,10 @@ This repository contains the source code for my personal portfolio website, wher
 
 ## 📌 Features & Sections
 
-- **Experience:** Technical Sales Engineer Co-op Intern at IBM in Austin, TX, (upcoming) February 2027 to May 2027.
-- **Projects:** Software engineering and technical builds with github links, tech stack details, and repository access.
-- **Hackathons:** Team hackathon projects, awards, Devpost links, and code repos.
-- **Activities:** Involvement in Student Engineers' Council at Texas A&M.
-- **Qualifications & Skills:** Programming languages, software engineering, cybersecurity, data and AI, tools, and certifications.
 - **About Me:** Academic background, technical interests, what I'm currently exploring, and the internships I'm looking for.
+- **Experience:** Upcoming IBM co-op in Austin, followed by Student Engineers' Council roles at Texas A&M.
+- **Projects:** Software builds and hackathon projects, with tech stacks, repository links, and Devpost pages.
+- **Qualifications & Skills:** Programming languages, software engineering, cybersecurity, data and AI, tools, and certifications.
 - **Blog:** A separate website, where I document what I am learning. I write about cybersecurity, computer science, technology news, and projects I am building, so I can look back on how my knowledge and interests develop.
 
 ---

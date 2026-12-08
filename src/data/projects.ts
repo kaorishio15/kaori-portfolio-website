@@ -16,18 +16,6 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    id: 'algovisualizer',
-    title: 'AlgoVisualizer',
-    group: 'personal',
-    category: 'Developer Tool',
-    year: '2026',
-    description:
-      'An interactive algorithm visualizer that steps through sorting and pathfinding algorithms frame by frame, with adjustable speed and array size to build intuition for how each one actually behaves.',
-    tags: ['React', 'JavaScript', 'HTML', 'CSS'],
-    image: '/images/projects/algovisualizer-image.png',
-    github: 'https://github.com/kaorishio15/algovisualizer',
-  },
-  {
     id: 'fileguard',
     title: 'Fileguard',
     group: 'personal',
@@ -50,6 +38,20 @@ export const projects: Project[] = [
       'A market-data dashboard that pulls live equity prices and overlays technical indicators, built to explore how far a lightweight charting stack can go without a heavyweight framework.',
     tags: ['Python', 'React', 'REST API'],
     github: 'https://github.com/kaorishioyama/tradescope',
+    live: 'https://tradescope-rho.vercel.app/',
+  },
+  {
+    id: 'algovisualizer',
+    title: 'AlgoVisualizer',
+    group: 'personal',
+    category: 'Developer Tool',
+    year: '2026',
+    description:
+      'An interactive algorithm visualizer that steps through sorting and pathfinding algorithms frame by frame, with adjustable speed and array size to build intuition for how each one actually behaves.',
+    tags: ['React', 'JavaScript', 'HTML', 'CSS'],
+    image: '/images/projects/algovisualizer-image.png',
+    github: 'https://github.com/kaorishio15/algovisualizer',
+    live: 'https://algovisualizer-rust.vercel.app/',
   },
   {
     id: 'blog',
