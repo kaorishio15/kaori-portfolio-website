@@ -2,22 +2,23 @@
 
 [![Built with React](https://img.shields.io/badge/React-18.x-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.x-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Vite](https://img.shields.io/badge/Vite-5.x-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.x-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Vite](https://img.shields.io/badge/Vite-6.x-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
 
-Welcome! I'm Kaori, a Computer Science student at Texas A&M University. 
+Welcome! My name is Kaori, and I am a Computer Science student at Texas A&M University. 
 
-This repository contains the source code for my personal portfolio website, where I showcase software projects, hackathon submissions, technical write-ups, and verified qualifications.
+This repository contains the source code for my personal portfolio website, where I showcase personal and hackathon projects, leadership, and qualifications.
 
 ---
 
 ## 📌 Features & Sections
 
-- **Projects:** Featured software engineering and technical builds with interactive links, tech stack details, and repository access.
-- **Hackathons:** Highlighting team hackathon projects, awards, Devpost links, and code repos.
-- **About Me:** Overview of my academic journey, technical interests, and leadership roles.
-- **Qualifications & Skills:** Clean categorization of programming languages, frameworks, cybersecurity tools, and certifications.
-- **Blog / Learning Tracker:** Documenting hands-on practice across platforms like TryHackMe and PicoCTF, plus home lab setups.
+- **Projects:** Software engineering and technical builds with github links, tech stack details, and repository access.
+- **Hackathons:** Team hackathon projects, awards, Devpost links, and code repos.
+- **Activities:** Involvement in Student Engineers' Council at Texas A&M.
+- **Qualifications & Skills:** Programming languages, software engineering, cybersecurity, data and AI, tools, and certifications.
+- **About Me:** Academic background, technical interests, what I'm currently exploring, and the internships I'm looking for.
+- **Blog:** A separate website, where I document what I am learning. I write about cybersecurity, computer science, technology news, and projects I am building, so I can look back on how my knowledge and interests develop.
 
 ---
 
@@ -31,48 +32,17 @@ This repository contains the source code for my personal portfolio website, wher
 
 ## 🚀 Getting Started
 
-To run this project locally on your machine:
-
-### Prerequisites
-
-- [Node.js](https://nodejs.org/) v18+ (recommended)
-- [pnpm](https://pnpm.io/) (this repo uses a `pnpm-lock.yaml`)
-
-If you don't have pnpm yet:
+You need [Node.js](https://nodejs.org/) 18+.
 
 ```bash
-npm install -g pnpm
+git clone https://github.com/kaorishio15/kaori-portfolio-website.git
+cd kaori-portfolio-website
+npm install
+npm run dev
 ```
 
-### Installation & Local Setup
+Open the URL Vite prints, usually http://localhost:5173.
 
-1. **Clone the repository:**
-
-   ```bash
-   git clone https://github.com/kaorishio15/kaori-portfolio-website.git
-   cd kaori-portfolio-website
-   ```
-
-2. **Install dependencies:**
-
-   ```bash
-   pnpm install
-   ```
-
-3. **Start the development server:**
-
-   ```bash
-   pnpm dev
-   ```
-
-   Vite will print a local URL, usually `http://localhost:5173`. Open that in your browser.
-
-If you already have the repo cloned, skip step 1 and run `pnpm install` then `pnpm dev` from the project folder.
-
-### Other scripts
-
-- `pnpm build` — production build
-- `pnpm preview` — serve the production build locally
-- `pnpm lint` — run ESLint
-
-If you prefer npm instead of pnpm, you can use `npm install` and `npm run dev` (and the matching `npm run` commands above).
+- `npm run build` — production build
+- `npm run preview` — preview that build
+- `npm run lint` — run ESLint
