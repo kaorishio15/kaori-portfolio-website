@@ -18,26 +18,26 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           />
         ) : (
           <div className="flex h-full w-full items-center justify-center">
-            <span className="font-display text-5xl text-text-muted/40 select-none">
+            <span className="font-display text-4xl text-text-muted/40 select-none">
               {project.title.slice(0, 2)}
             </span>
           </div>
         )}
       </div>
 
-      <div className="p-6">
-        <div className="flex items-baseline justify-between gap-4">
-          <h3 className="font-display text-xl text-text">{project.title}</h3>
+      <div className="p-4">
+        <div className="flex items-baseline justify-between gap-3">
+          <h4 className="font-display text-lg text-text">{project.title}</h4>
           <span className="font-mono text-xs text-text-muted shrink-0">{project.year}</span>
         </div>
 
         <p className="mt-1 font-mono text-xs text-secondary">{project.category}</p>
 
-        <p className="mt-4 text-[0.95rem] leading-relaxed text-text-muted max-w-[62ch]">
+        <p className="mt-3 text-sm leading-relaxed text-text-muted">
           {project.description}
         </p>
 
-        <ul className="mt-5 flex flex-wrap gap-2">
+        <ul className="mt-4 flex flex-wrap gap-1.5">
           {project.tags.map((tag) => (
             <li
               key={tag}
@@ -48,7 +48,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           ))}
         </ul>
 
-        <div className="mt-6 flex items-center gap-5">
+        <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
           {project.github && (
             <a
               href={project.github}
@@ -68,6 +68,17 @@ export default function ProjectCard({ project }: ProjectCardProps) {
               className="inline-flex items-center gap-1.5 text-sm text-text hover:text-accent transition-colors"
             >
               Live
+              <ArrowUpRight size={15} />
+            </a>
+          )}
+          {project.devpost && (
+            <a
+              href={project.devpost}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-sm text-text hover:text-accent transition-colors"
+            >
+              Devpost
               <ArrowUpRight size={15} />
             </a>
           )}
