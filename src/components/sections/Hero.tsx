@@ -23,7 +23,7 @@ export default function Hero() {
             </h1>
 
             <p className="mt-2 font-sans text-base font-medium text-text-muted sm:text-xl">
-              Computer Science Student @ Texas A&M
+              Computer Science @ Texas A&M University
             </p>
 
             <p className="mt-4 max-w-xl font-sans text-xs leading-relaxed text-text-muted sm:text-sm md:text-base">
@@ -90,7 +90,7 @@ export default function Hero() {
 
               <div className="relative h-full w-full overflow-hidden rounded-full border border-border bg-background shadow-xl">
                 <img
-                  src="/images/kaori-sec-headshot.jpg"
+                  src="/images/headshots/kaori-sec-headshot.jpg"
                   alt="Kaori Shioyama"
                   className="h-full w-full object-cover object-[center_80%]"
                 />

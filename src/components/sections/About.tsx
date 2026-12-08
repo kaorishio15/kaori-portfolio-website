@@ -5,10 +5,10 @@ export default function About() {
     <section id="about" className="border-t border-border px-6 py-18 md:px-10">
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-14 md:grid-cols-[320px_1fr]">
         <div>
-          <SectionLabel index="04" label="About" />
+          <SectionLabel index="05" label="About" />
           <div className="aspect-[4/5] w-full max-w-xs overflow-hidden border border-border bg-bg-raised">
             <img
-              src="/images/kaori-sec-headshot-2.jpg"
+              src="/images/headshots/kaori-sec-headshot-2.jpg"
               alt="Headshot picture"
               className="h-full w-full object-cover"
             />
@@ -17,7 +17,7 @@ export default function About() {
 
         <div className="max-w-2xl">
           <h2 className="font-display text-2xl text-text md:text-3xl">
-            Computer Science at Texas A&M
+            Computer Science @ Texas A&M University
           </h2>
 
           <p className="mt-6 text-[1.05rem] leading-relaxed text-text-muted">
