@@ -26,12 +26,14 @@ export const activities: Activity[] = [
         imageAlt: 'SEC legislation team in front of the Engineering Student Survey presentation',
         points: [
           'Lead engineering-wide student surveys, analyze 4,200+ responses, and present data-driven insights to College of Engineering administration, representing student perspectives in institutional decision-making.',
+          'Organized Engineering Town Hall, an open forum where students can directly engage with College of Engineering administration to discuss initiatives and concerns in order to improve the engineering student experience.',
         ],
       },
       {
         id: 'project-developer',
         title: 'Project Developer',
         dates: 'April 2026 – Present',
+        image: '/images/activities/placeholder-pd.jpg',
         points: [
           'Develop, test, and debug code for SEC’s internal websites and database systems to support council operations.',
           'Designed and developed a new website for onboarding future project developers in React and Git.',
