@@ -27,7 +27,7 @@ export default function Hero() {
             </p>
 
             <p className="mt-4 max-w-xl font-sans text-xs leading-relaxed text-text-muted sm:text-sm md:text-base">
-              Building practical software applications, digital forensics tools, and web platforms with React, TypeScript, and Python.
+              I am passionate about cybersecurity, software engineering, and emerging technologies, with a particular interest in building secure, reliable systems and developing solutions to real-world problems.
             </p>
 
             <div className="mt-6 flex flex-wrap items-center gap-3 sm:mt-8 sm:gap-4">
