@@ -6,7 +6,7 @@ export default function Qualifications() {
   return (
     <section id="qualifications" className="border-t border-border px-6 py-18 md:px-10">
       <div className="mx-auto max-w-6xl">
-        <SectionLabel index="03" label="Qualifications" />
+        <SectionLabel index="04" label="Qualifications" />
 
         {/* Skills Subsection */}
         <div className="mt-14">

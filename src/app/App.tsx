@@ -4,6 +4,7 @@ import Footer from "../components/layout/Footer";
 import Hero from "../components/sections/Hero";
 import Projects from "../components/sections/Projects";
 import Hackathons from "../components/sections/Hackathons";
+import Activities from "../components/sections/Activities";
 import About from "../components/sections/About";
 import Qualifications from "../components/sections/Qualifications";
 
@@ -15,6 +16,7 @@ export default function App() {
         <Hero />
         <Projects />
         <Hackathons />
+        <Activities />
         <Qualifications />
         <About />
       </main>

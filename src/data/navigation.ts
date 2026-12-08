@@ -9,6 +9,7 @@ export const navLinks: NavLink[] = [
   { label: 'Blog', href: 'https://technical-blog-nu.vercel.app/', external: true },
   { label: 'Projects', href: '#projects' },
   { label: 'Hackathons', href: '#hackathons' },
+  { label: 'Activities', href: '#activities' },
   { label: 'Qualifications', href: '#qualifications' },
   { label: 'About', href: '#about' },
 ]
