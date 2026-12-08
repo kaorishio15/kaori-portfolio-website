@@ -19,7 +19,7 @@ export const projects: Project[] = [
     description:
       'An interactive algorithm visualizer that steps through sorting and pathfinding algorithms frame by frame, with adjustable speed and array size to build intuition for how each one actually behaves.',
     tags: ['React', 'JavaScript', 'HTML', 'CSS'],
-    image: '/images/algovisualizer-image.png',
+    image: '/images/projects/algovisualizer-image.png',
     github: 'https://github.com/kaorishio15/algovisualizer',
   },
   {
@@ -30,7 +30,7 @@ export const projects: Project[] = [
     description:
       'A lightweight, stateless Python tool that safely analyzes untrusted files using static heuristics to identify potential malware or phishing indicators and produces an explainable 0–100 threat score without executing the files.',
     tags: ['Python', 'Flask', 'JavaScript', 'SQLite'],
-    image: '/images/fileguard-thumbnail.png',
+    image: '/images/projects/fileguard-thumbnail.png',
     github: 'https://github.com/kaorishio15/fileguard.git',
   },
   {
@@ -51,7 +51,7 @@ export const projects: Project[] = [
     description:
       'Developed a personal technical blog to document ongoing learning in programming and cybersecurity, featuring an automated content system and reusable client-side architecture for dynamically discovering, rendering, and organizing blog posts.',
     tags: ['React', 'TypeScript', 'MDX'],
-    image: '/images/technical-blog-thumbnail.png',
+    image: '/images/projects/technical-blog-thumbnail.png',
     github: 'https://github.com/kaorishio15/technical-blog',
   },
 ]
