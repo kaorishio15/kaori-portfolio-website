@@ -12,7 +12,7 @@ export default function Qualifications() {
           <div className="grid grid-cols-1 gap-x-12 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
             {skillCategories.map((group) => (
               <div key={group.category}>
-                <p className="font-mono text-xs uppercase tracking-wider text-secondary/80">
+                <p className="font-mono text-base uppercase tracking-wider text-secondary/80">
                   {group.category}
                 </p>
                 <ul className="mt-4 space-y-2.5">
@@ -29,7 +29,7 @@ export default function Qualifications() {
 
         {/* Certifications Subsection */}
         <div className="mt-20 border-t border-border/60 pt-10">
-          <p className="font-mono text-xs uppercase tracking-wider text-secondary">
+          <p className="font-mono text-base uppercase tracking-wider text-secondary">
             Certifications
           </p>
 
