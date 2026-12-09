@@ -24,7 +24,7 @@ export const projects: Project[] = [
     description:
       'A lightweight, stateless Python tool that safely analyzes untrusted files using static heuristics to identify potential malware or phishing indicators and produces an explainable 0–100 threat score without executing the files.',
     tags: ['Python', 'Flask', 'JavaScript', 'SQLite'],
-    image: '/images/projects/fileguard.png',
+    image: '/images/projects/fileguard-project.png',
     github: 'https://github.com/kaorishio15/fileguard.git',
     live: 'https://fileguard-three.vercel.app/',
   },
@@ -37,7 +37,7 @@ export const projects: Project[] = [
     description:
       'A market-data dashboard that pulls live equity prices and overlays technical indicators, built to explore how far a lightweight charting stack can go without a heavyweight framework.',
     tags: ['Python', 'React', 'REST API'],
-    image: '/images/projects/tradescopr-project.png',
+    image: '/images/projects/tradescope-project.png',
     github: 'https://github.com/kaorishioyama/tradescope',
     live: 'https://tradescope-rho.vercel.app/',
   },
