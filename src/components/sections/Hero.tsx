@@ -209,7 +209,7 @@ export default function Hero() {
             )}
 
             <dl className="mt-1 space-y-1.5 pl-4">
-              {identity.map(([key, value]) => {
+              {identity.map(([key]) => {
                 const keyText = shown(`key:${key}`, count)
                 const valueText = shown(`value:${key}`, count)
                 const typingKey = isTyping(`key:${key}`, count)
