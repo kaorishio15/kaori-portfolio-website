@@ -63,7 +63,7 @@ export const projects: Project[] = [
     description:
       'Developed a personal technical blog to document ongoing learning in programming and cybersecurity, featuring an automated content system and reusable client-side architecture for dynamically discovering, rendering, and organizing blog posts.',
     tags: ['React', 'TypeScript', 'MDX'],
-    image: '/images/projects/technical-blog-thumbnail.png',
+    image: '/images/projects/technical-blog.png',
     github: 'https://github.com/kaorishio15/technical-blog',
     live: 'https://technical-blog-nu.vercel.app/',
   },
