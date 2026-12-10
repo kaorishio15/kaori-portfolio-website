@@ -4,6 +4,8 @@ export interface Experience {
   title: string
   location: string
   dates: string
+  image?: string
+  imageAlt?: string
 }
 
 export const experiences: Experience[] = [
@@ -13,6 +15,8 @@ export const experiences: Experience[] = [
     title: 'Technical Sales Engineer Co-op Intern',
     location: 'Austin, TX',
     dates: '(Upcoming) February 2027 – May 2027',
+    image: '/images/activities/ibm-image.jpg',
+    imageAlt: 'IBM logo',
   },
 ]
 
